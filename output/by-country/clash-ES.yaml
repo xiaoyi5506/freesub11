@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - xiaohe
+  server: 108.181.121.170
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇪🇸 西班牙 (Spain) 02 - xiaohe
   server: 213.182.201.136
   port: 3090
   udp: true
@@ -13,13 +20,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: vless
-- name: 🇪🇸 西班牙 (Spain) 02 - xiaohe
-  server: 108.181.121.170
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
 - name: 🇪🇸 西班牙 (Spain) 03 - xiaohe
   server: 212.227.235.66
   port: 2053
@@ -31,9 +31,9 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇪🇸 西班牙 (Spain) 04 - xiaohe
-  server: 4ad17eg.es17.h1clayd.shop
+  server: 194.87.45.35
   port: 443
   udp: true
   type: vless
@@ -47,19 +47,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 7232d6f110bc
-- name: 🇪🇸 西班牙 (Spain) 05 - xiaohe
-  server: 46.203.233.105
-  port: 2087
-  udp: true
-  type: vless
-  uuid: 3b41ca3b-c15e-4006-b5d2-6c582b3b7c03
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: VZDaJcWqU7og6erDHuB3TPrcN1KuTz1qQDfdbWwTWGk
-    short-id: c216cfede5b662ae
-  servername: media-cache.cdn.tv-av.fun
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,7 +56,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 02 - xiaohe
   - 🇪🇸 西班牙 (Spain) 03 - xiaohe
   - 🇪🇸 西班牙 (Spain) 04 - xiaohe
-  - 🇪🇸 西班牙 (Spain) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -79,6 +65,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 02 - xiaohe
   - 🇪🇸 西班牙 (Spain) 03 - xiaohe
   - 🇪🇸 西班牙 (Spain) 04 - xiaohe
-  - 🇪🇸 西班牙 (Spain) 05 - xiaohe
 rules:
 - MATCH,PROXIES

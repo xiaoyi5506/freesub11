@@ -5,20 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
-  server: 144.31.174.2
-  port: 2083
-  udp: true
-  type: vless
-  uuid: e0416caa-dc0b-4a92-adc2-7bf8ad2e6ee9
-  tls: true
-  servername: onecloudstream.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /vless-ws
-- name: 🇨🇿 捷克 (Czech) 02 - xiaohe
-  server: 153.76.190.31
+  server: leviko-nl0341.shopingggg.ir
   port: 2083
   udp: true
   type: vless
@@ -26,6 +13,19 @@ proxies:
   tls: true
   servername: speedtestmark.com
   skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vless-ws
+- name: 🇨🇿 捷克 (Czech) 02 - xiaohe
+  server: 144.31.174.2
+  port: 2083
+  udp: true
+  type: vless
+  uuid: 7933fe1d-c948-4bd5-87b7-b4ba530cf3c4
+  tls: true
+  servername: onecloudstream.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /vless-ws
