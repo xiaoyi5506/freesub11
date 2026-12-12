@@ -4,24 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe
-  server: trtn.fusetea.ir
-  port: 4050
+- name: 🇷🇴 罗马尼亚 (Romania) 01 - xiaohe
+  server: 82.152.132.211
+  port: 8044
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
+  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe
+  - 🇷🇴 罗马尼亚 (Romania) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe
+  - 🇷🇴 罗马尼亚 (Romania) 01 - xiaohe
 rules:
 - MATCH,PROXIES
